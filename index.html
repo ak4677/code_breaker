@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Breaker – Array Heist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🛡️ Code Breaker – The Array Heist</h1>
+  <p>Insert, delete, and search to crack the secret code!</p>
+
+  <!-- Timer -->
+  <div id="timerBox">Time: <span id="timer">60</span> seconds</div>
+
+  <!-- Array Display -->
+  <div id="arrayStrip" class="array"></div>
+
+  <!-- Controls -->
+  <div class="controls">
+    <h2>Operations</h2>
+
+    <label>Index: <input type="number" id="indexInput" min="0" max="9"></label>
+    <label>Value: <input type="number" id="valueInput" min="0" max="9"></label>
+    <button id="insertBtn">Insert</button>
+    <button id="deleteBtn">Delete</button>
+    <br><br>
+
+    <label>Pattern: <input type="text" id="patternInput" placeholder="e.g. 2,1,4"></label>
+    <button id="searchBtn">Search</button>
+    <button id="checkSecretBtn">Check Secret</button>
+    <br><br>
+
+    <label>Level:
+      <select id="levelSelect">
+        <option value="1">Level 1 (2-digit)</option>
+        <option value="2">Level 2 (3-digit)</option>
+        <option value="3">Level 3 (reverse)</option>
+      </select>
+    </label>
+    <button id="resetBtn">Reset</button>
+    <button id="revealBtn">Reveal Secret</button>
+  </div>
+
+  <p id="hint"></p>
+  <p id="messages"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
